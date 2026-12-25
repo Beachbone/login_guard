@@ -1,5 +1,7 @@
 # Login Guard (WBCE CMS)
 
+[Deutsche Fassung](README.de.md)
+
 Second factor after the password for backend and frontend sign-ins: passkeys,
 authenticator apps and recovery codes. Runs on WBCE 1.6.11+ and 1.7.x, no
 changes to the core.
