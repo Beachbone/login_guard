@@ -1,0 +1,97 @@
+name: Gerätetest
+description: Ergebnisse der Checkliste GERAETETEST-COMMUNITY.md für ein Gerät oder eine Test-Sitzung
+title: "Gerätetest: <System> / <Browser>"
+labels: ["gerätetest"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Testen! Checkliste: [GERAETETEST-COMMUNITY.md](https://github.com/Beachbone/login_guard/blob/main/GERAETETEST-COMMUNITY.md).
+        Bitte ein Issue pro Gerät oder Test-Sitzung. Bewertung: ✅ geht · ⚠️ geht mit Umweg · ❌ geht nicht · – nicht angeboten.
+        Bitte keine Passwörter, Wiederherstellungscodes oder App-Schlüssel einfügen.
+  - type: input
+    id: login_guard
+    attributes:
+      label: Login-Guard-Version
+      placeholder: "0.4.9"
+    validations:
+      required: true
+  - type: dropdown
+    id: wbce
+    attributes:
+      label: WBCE-Version
+      options:
+        - "1.6.11"
+        - "1.7.x"
+        - andere (unten angeben)
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: PHP-Version und Backend-Theme
+      placeholder: "PHP 8.2, WBCE Flat Theme"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Gerät und Betriebssystem
+      placeholder: "Samsung Galaxy A54, Android 14 / Windows 11 23H2 / Linux Mint 22"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser mit Version
+      placeholder: "Chrome 131 / Firefox 133 / Safari 18"
+    validations:
+      required: true
+  - type: checkboxes
+    id: blocks
+    attributes:
+      label: Getestete Blöcke
+      options:
+        - label: A – Passkey einrichten und anmelden
+        - label: B – Authenticator-App
+        - label: C – Wiederherstellungscodes
+        - label: D – Gerät merken
+        - label: E – Mails, Sperre, Zurücksetzen
+        - label: F – Bildschirm, Tastatur, Website
+        - label: G – Notschalter
+  - type: textarea
+    id: passkey
+    attributes:
+      label: "A – Passkey"
+      description: Welche Speicherorte bietet der Browser an, wie lange dauert der Dialog?
+      value: |
+        | Passkey im Gerät | Handy per QR | Sicherheitsschlüssel | Dialogdauer | Bemerkung |
+        |---|---|---|---|---|
+        |  |  |  |  |  |
+  - type: textarea
+    id: app
+    attributes:
+      label: "B – Authenticator-App"
+      value: |
+        | App | Scan | Von Hand | Anmeldung | Bemerkung |
+        |---|---|---|---|---|
+        |  |  |  |  |  |
+  - type: textarea
+    id: other
+    attributes:
+      label: "C–G – Ergebnisse"
+      description: Nur Auffälligkeiten nötig; alles andere gilt als ✅.
+      placeholder: |
+        C3 ✅
+        F1 ⚠️ Knopf „Fertig“ auf 320 px halb verdeckt
+  - type: textarea
+    id: log
+    attributes:
+      label: Protokollzeilen bei ❌ oder ⚠️
+      description: Aus Admin-Tools → Login Guard → Protokoll (Zeit, Ereignis, Details). IP-Adressen sind dort schon gekürzt.
+      render: text
+  - type: textarea
+    id: shots
+    attributes:
+      label: Bildschirmfotos und Sonstiges
+      description: Bilder per Drag & Drop einfügen.

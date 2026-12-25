@@ -136,12 +136,13 @@ manche Hersteller-Scanner zeigen nur den Text „FIDO:/…“.
 
 ## Rückmeldung
 
-Bitte als **[Issue auf GitHub](https://github.com/Beachbone/login_guard/issues/new)**
-(ein Issue pro Gerät oder Test-Sitzung, Titel z. B. „Gerätetest: Android 14 / Chrome“).
+Bitte als **[Issue auf GitHub](https://github.com/Beachbone/login_guard/issues/new?template=geraetetest.yml)**
+mit der Vorlage „Gerätetest“ (ein Issue pro Gerät oder Test-Sitzung).
 Download des Moduls: [Releases](https://github.com/Beachbone/login_guard/releases).
 
-Bitte angeben: WBCE-Version, PHP-Version, Backend-Theme, Gerät, System, Browser
-(jeweils mit Version) und die ausgefüllten Tabellen. Bei ❌ die Fehlermeldung und die
-Zeile aus dem Protokoll, gern mit Bildschirmfoto.
+Das Formular fragt Versionen, Gerät und Browser ab und enthält die Tabellen aus
+Block A und B. Bei ❌ bitte die Fehlermeldung und die Zeile aus dem Protokoll
+mitschicken, gern mit Bildschirmfoto. Keine Passwörter, Codes oder App-Schlüssel
+einfügen.
 
 Danach die Testkonten löschen oder unter *Personen* zurücksetzen.
