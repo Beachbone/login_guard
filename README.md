@@ -110,7 +110,7 @@ ways and the lock of one account in phpMyAdmin.
 ## Install
 
 Download `login_guard-<version>.zip` from the
-[latest release](https://github.com/Beachbone/login_guard/releases/latest) and
+[releases](https://github.com/Beachbone/login_guard/releases) and
 install it under *Add-ons → Modules*.
 
 Building the ZIP yourself: `python3 build.py`, or pack the **contents** of the

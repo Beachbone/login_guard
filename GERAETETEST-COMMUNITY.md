@@ -10,7 +10,7 @@ Jeder Beitrag hilft – auch nur eine Zeile der Tabelle in Block A.
 ## Vorbereitung
 
 - Modul: `login_guard-<Version>.zip` aus dem
-  [aktuellen Release](https://github.com/Beachbone/login_guard/releases/latest).
+  [Releases](https://github.com/Beachbone/login_guard/releases).
 - **Nur auf einer Testinstallation** mit HTTPS (Passkeys gehen nur mit HTTPS).
   WBCE 1.6.11 oder 1.7, PHP 8.1+, Modul `login_guard` installiert.
 - Zwei Testkonten anlegen:
@@ -138,7 +138,7 @@ manche Hersteller-Scanner zeigen nur den Text „FIDO:/…“.
 
 Bitte als **[Issue auf GitHub](https://github.com/Beachbone/login_guard/issues/new)**
 (ein Issue pro Gerät oder Test-Sitzung, Titel z. B. „Gerätetest: Android 14 / Chrome“).
-Download des Moduls: [aktuelles Release](https://github.com/Beachbone/login_guard/releases/latest).
+Download des Moduls: [Releases](https://github.com/Beachbone/login_guard/releases).
 
 Bitte angeben: WBCE-Version, PHP-Version, Backend-Theme, Gerät, System, Browser
 (jeweils mit Version) und die ausgefüllten Tabellen. Bei ❌ die Fehlermeldung und die
