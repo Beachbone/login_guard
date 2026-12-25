@@ -1,0 +1,7 @@
+/* Login Guard — warning bar while the emergency switch var/login_guard.off is on. */
+#lg-switch-notice {
+    position: sticky; top: 0; z-index: 9999;
+    display: flex; align-items: center; gap: .6rem; padding: .6rem 1rem;
+    background: var(--danger, #b02a37); color: #fff; font-weight: 600; line-height: 1.4;
+}
+#lg-switch-notice .fa { color: #fff; }
