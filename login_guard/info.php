@@ -20,8 +20,7 @@
 $module_directory   = 'login_guard';
 $module_name        = 'Login Guard (2FA)';
 $module_function    = 'tool,initialize';
-$module_version     = '0.4.10';
-$module_status      = 'alpha';
+$module_version     = '0.5.0';
 $module_platform    = '1.6.11';
 $module_author      = 'Jürgen Auerbach';
 $module_license     = 'GNU GPL2 (or any later version)';
@@ -32,6 +31,7 @@ $module_description = 'Second factor after the password (passkeys, authenticator
 /**
  * Version history
  *
+ * 0.5.0 - first beta; $module_status removed from info.php
  * 0.4.10 - full license texts (GPL 2, MIT for qrcode.js), NOTICE.txt, file headers; no code changes
  * 0.4.9 - code cleanup, LICENSE.txt, info completed
  * 0.4.8 - new recovery codes block every page until "stored safely" is ticked; late confirmation

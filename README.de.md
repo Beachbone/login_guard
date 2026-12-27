@@ -6,7 +6,7 @@ Zweite Anmeldestufe nach dem Passwort für Backend und Website: Passkeys,
 Authenticator-Apps und Wiederherstellungscodes. Läuft unter WBCE 1.6.11+ und
 1.7.x, ohne Änderungen am Kern.
 
-Status: **alpha** – alle Funktionen sind fertig und auf beiden WBCE-Versionen
+Status: **beta** – alle Funktionen sind fertig und auf beiden WBCE-Versionen
 automatisch getestet; die Tests auf echten Geräten laufen noch (siehe
 [GERAETETEST-COMMUNITY.md](GERAETETEST-COMMUNITY.md)). Bitte zuerst auf einer
 Testinstallation ausprobieren.

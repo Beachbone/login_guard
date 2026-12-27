@@ -6,7 +6,7 @@ Second factor after the password for backend and frontend sign-ins: passkeys,
 authenticator apps and recovery codes. Runs on WBCE 1.6.11+ and 1.7.x, no
 changes to the core.
 
-Status: **alpha** – all functions are in place and tested automatically on both
+Status: **beta** – all functions are in place and tested automatically on both
 WBCE versions; tests on real devices are still running (see
 [GERAETETEST-COMMUNITY.md](GERAETETEST-COMMUNITY.md)). Try it on a test
 installation first.
