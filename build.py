@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Login Guard (2FA) - build script
+# Copyright (C) 2026 Jürgen Auerbach
+# License: GNU GPL2 (or any later version), see LICENSE
 """Build login_guard-<version>.zip with the module files at the archive root (1.6 installer trap)."""
 import os, re, zipfile
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'login_guard')

@@ -153,4 +153,5 @@ das Modul, und wird nur dort geladen.
 ## Lizenz
 
 GNU GPL 2 oder jede spätere Version, siehe [LICENSE](LICENSE).
-Enthält den QR-Code-Generator von Kazuhiko Arase (MIT-Lizenz).
+Enthält den QR-Code-Generator `qrcode.js` von Kazuhiko Arase unter der [MIT-Lizenz](login_guard/js/vendor/qrcode.LICENSE.txt).
+Copyright und Hinweise zu Drittanbieter-Code: [NOTICE.txt](login_guard/NOTICE.txt).

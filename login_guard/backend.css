@@ -1,4 +1,15 @@
-/* Login Guard — design system "WBCE 1.7 Backend": core tokens only, rules scoped to the wrapper. */
+/**
+ * Login Guard — design system "WBCE 1.7 Backend": core tokens only, rules scoped to the wrapper.
+ *
+ * @category    module
+ * @package     login_guard
+ * @author      Jürgen Auerbach
+ * @copyright   2026 Jürgen Auerbach
+ * @license     GNU GPL2 (or any later version), see LICENSE.txt and NOTICE.txt
+ * @link        https://github.com/Beachbone/login_guard
+ * @platform    WBCE CMS 1.6.11+ and 1.7
+ */
+
 .login_guard-tool { contain: inline-size; }
 
 /* Argos/MAK hide the first h2 of a module; card titles must stay visible. */

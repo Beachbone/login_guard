@@ -6,14 +6,21 @@
  *
  * Emergency switch (server access): create var/login_guard.off in the WBCE root.
  *
- * @author    Jürgen Auerbach
- * @copyright 2026 Jürgen Auerbach
- * @license   GNU GPL2 (or any later version), see LICENSE.txt
+ * Includes the QR code generator js/vendor/qrcode.js by Kazuhiko Arase (MIT license),
+ * see js/vendor/qrcode.LICENSE.txt.
+ *
+ * @category    module
+ * @package     login_guard
+ * @author      Jürgen Auerbach
+ * @copyright   2026 Jürgen Auerbach
+ * @license     GNU GPL2 (or any later version), see LICENSE.txt and NOTICE.txt
+ * @link        https://github.com/Beachbone/login_guard
+ * @platform    WBCE CMS 1.6.11+ and 1.7
  */
 $module_directory   = 'login_guard';
 $module_name        = 'Login Guard (2FA)';
 $module_function    = 'tool,initialize';
-$module_version     = '0.4.9';
+$module_version     = '0.4.10';
 $module_status      = 'alpha';
 $module_platform    = '1.6.11';
 $module_author      = 'Jürgen Auerbach';
@@ -25,6 +32,7 @@ $module_description = 'Second factor after the password (passkeys, authenticator
 /**
  * Version history
  *
+ * 0.4.10 - full license texts (GPL 2, MIT for qrcode.js), NOTICE.txt, file headers; no code changes
  * 0.4.9 - code cleanup, LICENSE.txt, info completed
  * 0.4.8 - new recovery codes block every page until "stored safely" is ticked; late confirmation
  * 0.4.7 - help corrections, admin tab "Help", log retention setting, full log view and CSV export

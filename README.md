@@ -143,4 +143,5 @@ and is only loaded there.
 ## License
 
 GNU GPL 2 or any later version, see [LICENSE](LICENSE).
-Includes the QR code generator by Kazuhiko Arase (MIT license).
+Includes the QR code generator `qrcode.js` by Kazuhiko Arase under the [MIT license](login_guard/js/vendor/qrcode.LICENSE.txt).
+Copyright and third-party notices: [NOTICE.txt](login_guard/NOTICE.txt).

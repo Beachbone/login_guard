@@ -1,4 +1,14 @@
-/* Login Guard — WBCE 1.6 only: the 1.7 tokens and cp-* classes, scoped to the module. */
+/**
+ * Login Guard — WBCE 1.6 only: the 1.7 tokens and cp-* classes, scoped to the module.
+ *
+ * @category    module
+ * @package     login_guard
+ * @author      Jürgen Auerbach
+ * @copyright   2026 Jürgen Auerbach
+ * @license     GNU GPL2 (or any later version), see LICENSE.txt and NOTICE.txt
+ * @link        https://github.com/Beachbone/login_guard
+ * @platform    WBCE CMS 1.6.11+ and 1.7
+ */
 
 .login_guard-tool, .lg-page-body, .lg-wait, #lg-switch-notice {
     --accent: #447fbc;
