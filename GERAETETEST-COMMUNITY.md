@@ -73,7 +73,7 @@ manche Hersteller-Scanner zeigen nur den Text „FIDO:/…“.
 
 ## B. Authenticator-App
 
-1. [ ] *App hinzufügen* → QR-Code mit der App scannen → ersten Code eingeben.
+1. [ ] *App einrichten* → QR-Code mit der App scannen → ersten Code eingeben.
 2. [ ] Klappt der Scan nicht: Schlüssel mit dem Kopierknopf übernehmen und in der App
        von Hand eintragen.
 3. [ ] Abmelden, anmelden, mit App-Code bestätigen.
@@ -84,6 +84,7 @@ manche Hersteller-Scanner zeigen nur den Text „FIDO:/…“.
 | Google Authenticator | | | | | bekannt: mit einem Google-Konto ging es nicht, mit einem anderen schon – Ursache offen |
 | Microsoft Authenticator | | | | | |
 | Aegis / 2FAS / FreeOTP | | | | | |
+| Buhl Authenticator | | ✅ | | | |
 | Passwortmanager mit TOTP (Bitwarden, KeePassXC, 1Password, …) | | | | | |
 
 ## C. Wiederherstellungscodes
